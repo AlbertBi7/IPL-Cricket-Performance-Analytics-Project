@@ -25,6 +25,42 @@ The notebook explores the following questions:
 7. **Team Performance** – How do teams compare in overall results and season-wise win percentages?
 8. **Bowler Performance by Phase** – Which bowlers take wickets, restrict scoring, and rank well across different match phases?
 
+## Visualizations
+
+### Scoring Trends Across Seasons
+
+**Run Rate by Match Phase**
+
+![IPL run rate trends by phase](Images/iplRunRateTrendsbyPhase.png)
+
+**Boundary Percentage by Match Phase**
+
+![IPL boundary percentage trends by phase](Images/iplBoundaryPercentageTrendsbyPhase.png)
+
+**Wicket Rate by Match Phase**
+
+![IPL wicket rate trends by phase](Images/iplWicketRateTrendsbyPhase.png)
+
+### Match and Toss Analysis
+
+**Chasing vs Defending Win Percentage by Season**
+
+![Chasing versus defending win percentage](Images/iplChasingvsDefendingWinPercentageBySeason.png)
+
+**Toss Winner Success Percentage by Venue**
+
+![Toss winner success percentage by venue](Images/tossWinnerSuccessPercentagebyIPLVenue.png)
+
+**Defending Win Percentage by Venue and First-Innings Score**
+
+![Defending win percentage by venue and first innings score](Images/defendingWinPercentagebyVenueandFirstInningsScore.png)
+
+### Team Performance
+
+**Team Win Percentage Across Seasons**
+
+![Team win percentage across seasons](Images/iplTeamWinPercentageAcrossSeasons.png)
+
 ## Tools and Technologies
 
 - Python
