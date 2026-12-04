@@ -6,6 +6,12 @@ An exploratory data analysis project on Indian Premier League (IPL) cricket data
 
 The goal is to identify and communicate patterns in IPL performance through data cleaning, exploratory data analysis (EDA), summary tables, and visualizations.
 
+## Notebook
+
+[Open the IPL Cricket Performance Analytics notebook](IPL_Cricket_Performance_Analytics_Organized.ipynb)
+
+The notebook can be viewed directly on GitHub or opened in Google Colab.
+
 ## Analysis Covered
 
 The notebook explores the following questions:
