@@ -1,0 +1,6 @@
+# Python dependencies for the IPL Cricket Performance Analytics project
+pandas
+numpy
+matplotlib
+seaborn
+kagglehub
